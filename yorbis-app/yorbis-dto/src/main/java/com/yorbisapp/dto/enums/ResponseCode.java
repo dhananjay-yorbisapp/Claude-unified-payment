@@ -1,0 +1,31 @@
+package com.yorbisapp.dto.enums;
+
+public enum ResponseCode {
+    USER_CREATED("USER_CREATED"),
+    USER_EXISTS("USER_EXISTS"),
+    USER_CREATION_FAILED("USER_CREATION_FAILED"),
+    COMPANY_NOT_FOUND("COMPANY_NOT_FOUND"),
+    USER_NOT_FOUND("USER_NOT_FOUND"),
+    INVALID_CREDENTIALS("INVALID_CREDENTIALS"),
+    EMAIL_NOT_VERIFIED("EMAIL_NOT_VERIFIED"),
+    LOGIN_ERROR("LOGIN_ERROR"),
+    MAPPING_NOT_FOUND("MAPPING_NOT_FOUND"),
+    COMPANY_UPDATED("COMPANY_UPDATED"),
+    ONBOARDING_NOT_FOUND("ONBOARDING_NOT_FOUND"),
+
+
+    INTERNAL_SERVER_ERROR("INTERNAL_SERVER_ERROR"),
+    INVALID_REQUEST("INVALID_REQUEST"),
+    INVALID_INPUT("INVALID_INPUT"),
+    SUCCESS("SUCCESS");
+
+    private final String code;
+
+    ResponseCode(String code) {
+        this.code = code;
+    }
+
+    public String getCode() {
+        return code;
+    }
+}

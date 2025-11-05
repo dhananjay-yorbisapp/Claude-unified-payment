@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: yorbis-app
+  profiles:
+    active: dev
+
+# Optional: server port
+server:
+  port: 8080
+
+# Swagger / OpenAPI settings
+springdoc:
+  api-docs:
+    path: /api-docs            # OpenAPI JSON endpoint
+  swagger-ui:
+    path: /swagger-ui.html     # Swagger UI endpoint
+    operations-sorter: alpha
+    default-model-rendering: example
+    display-request-duration: true
+
+# Jackson settings
+  jackson:
+    serialization:
+      indent-output: false
+
+# Cache defaults (can be overridden per profile)
+  cache:
+    type: redis
+    redis:
+      time-to-live: 3600000  # default 1 hour
+      cache-null-values: false
